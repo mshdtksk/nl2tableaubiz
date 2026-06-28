@@ -1,0 +1,33 @@
+# Copy to config.yaml and fill in. config.yaml should be gitignored.
+# If config.yaml is absent, the app starts in demo mode automatically.
+
+# Active data source: "snowflake" (prod) or "demo" (bundled CSV via DuckDB).
+source: "snowflake"
+
+demo:
+  csv_path: "data/sample_sales.csv"
+  table: "SALES"
+
+snowflake:
+  account: "xy12345.ap-northeast-1.aws"
+  user: "ANALYTICS_RO"
+  # Prefer key-pair or externalbrowser auth over a raw password in prod.
+  authenticator: "snowflake"          # or "externalbrowser"
+  password: "${SNOWFLAKE_PASSWORD}"   # env-var expansion supported
+  role: "ANALYTICS_READONLY"          # MUST be a read-only role
+  warehouse: "ANALYTICS_WH"
+  database: "ANALYTICS"
+  schema: "PUBLIC"
+
+llm:
+  provider: "anthropic"               # anthropic | openai
+  model: "claude-opus-4-8"
+  api_key: "${ANTHROPIC_API_KEY}"
+
+guardrails:
+  max_rows: 1000000                   # hard LIMIT injected into every query
+  # Tables the NL→spec step is allowed to target. Empty = allow all in schema.
+  allowed_tables: []
+
+output_dir: "./dist"
+templates_dir: "./templates"

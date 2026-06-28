@@ -1,0 +1,73 @@
+ORDER_DATE,REGION,CATEGORY,SEGMENT,REVENUE,QUANTITY
+2025-01-01,APAC,Technology,Home Office,3945,31
+2025-01-01,APAC,Furniture,Consumer,2688,21
+2025-01-01,APAC,Office Supplies,Home Office,1912,16
+2025-01-01,EMEA,Technology,Home Office,4608,56
+2025-01-01,EMEA,Furniture,Consumer,2473,21
+2025-01-01,EMEA,Office Supplies,Home Office,1202,10
+2025-01-01,AMER,Technology,Home Office,5696,53
+2025-01-01,AMER,Furniture,Corporate,4495,55
+2025-01-01,AMER,Office Supplies,Consumer,2109,21
+2025-01-01,LATAM,Technology,Consumer,3001,23
+2025-01-01,LATAM,Furniture,Consumer,1670,19
+2025-01-01,LATAM,Office Supplies,Corporate,1225,9
+2025-02-01,APAC,Technology,Home Office,5427,62
+2025-02-01,APAC,Furniture,Corporate,2483,25
+2025-02-01,APAC,Office Supplies,Home Office,1863,14
+2025-02-01,EMEA,Technology,Home Office,4048,48
+2025-02-01,EMEA,Furniture,Home Office,2581,26
+2025-02-01,EMEA,Office Supplies,Consumer,1950,14
+2025-02-01,AMER,Technology,Corporate,5372,45
+2025-02-01,AMER,Furniture,Corporate,3025,29
+2025-02-01,AMER,Office Supplies,Home Office,1648,12
+2025-02-01,LATAM,Technology,Home Office,2771,23
+2025-02-01,LATAM,Furniture,Home Office,2769,30
+2025-02-01,LATAM,Office Supplies,Corporate,1016,7
+2025-03-01,APAC,Technology,Home Office,6053,49
+2025-03-01,APAC,Furniture,Consumer,2958,36
+2025-03-01,APAC,Office Supplies,Corporate,1686,20
+2025-03-01,EMEA,Technology,Home Office,6661,67
+2025-03-01,EMEA,Furniture,Home Office,3294,24
+2025-03-01,EMEA,Office Supplies,Home Office,1603,16
+2025-03-01,AMER,Technology,Consumer,7669,68
+2025-03-01,AMER,Furniture,Home Office,4311,32
+2025-03-01,AMER,Office Supplies,Corporate,1852,13
+2025-03-01,LATAM,Technology,Consumer,4082,47
+2025-03-01,LATAM,Furniture,Consumer,3116,34
+2025-03-01,LATAM,Office Supplies,Consumer,1500,14
+2025-04-01,APAC,Technology,Consumer,5618,48
+2025-04-01,APAC,Furniture,Corporate,3840,27
+2025-04-01,APAC,Office Supplies,Consumer,2110,24
+2025-04-01,EMEA,Technology,Home Office,6485,51
+2025-04-01,EMEA,Furniture,Corporate,2549,24
+2025-04-01,EMEA,Office Supplies,Corporate,1150,9
+2025-04-01,AMER,Technology,Home Office,5794,52
+2025-04-01,AMER,Furniture,Consumer,4280,49
+2025-04-01,AMER,Office Supplies,Home Office,1843,15
+2025-04-01,LATAM,Technology,Home Office,3383,33
+2025-04-01,LATAM,Furniture,Consumer,2689,21
+2025-04-01,LATAM,Office Supplies,Home Office,1675,14
+2025-05-01,APAC,Technology,Corporate,4308,31
+2025-05-01,APAC,Furniture,Corporate,3242,34
+2025-05-01,APAC,Office Supplies,Home Office,2546,29
+2025-05-01,EMEA,Technology,Corporate,7007,50
+2025-05-01,EMEA,Furniture,Home Office,4218,48
+2025-05-01,EMEA,Office Supplies,Corporate,2325,25
+2025-05-01,AMER,Technology,Home Office,8945,84
+2025-05-01,AMER,Furniture,Consumer,5704,45
+2025-05-01,AMER,Office Supplies,Home Office,1776,17
+2025-05-01,LATAM,Technology,Home Office,4850,45
+2025-05-01,LATAM,Furniture,Home Office,2641,27
+2025-05-01,LATAM,Office Supplies,Consumer,1217,10
+2025-06-01,APAC,Technology,Consumer,6981,86
+2025-06-01,APAC,Furniture,Home Office,4438,47
+2025-06-01,APAC,Office Supplies,Consumer,2529,30
+2025-06-01,EMEA,Technology,Consumer,5130,47
+2025-06-01,EMEA,Furniture,Home Office,2813,20
+2025-06-01,EMEA,Office Supplies,Home Office,1957,20
+2025-06-01,AMER,Technology,Corporate,8980,98
+2025-06-01,AMER,Furniture,Consumer,5102,50
+2025-06-01,AMER,Office Supplies,Corporate,2256,18
+2025-06-01,LATAM,Technology,Home Office,5055,42
+2025-06-01,LATAM,Furniture,Consumer,2654,26
+2025-06-01,LATAM,Office Supplies,Consumer,1181,12

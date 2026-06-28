@@ -1,0 +1,24 @@
+# nl2tableau dependencies
+# Install everything:   pip install -r requirements.txt
+# Minimal subsets per mode are documented in SETUP.md.
+
+# --- Core (always) ---------------------------------------------------------
+pandas>=2.1            # dataframes throughout the pipeline
+pyyaml>=6.0           # config.yaml loading (skip if you never use config.yaml)
+
+# --- Streamlit UI + themed preview -----------------------------------------
+streamlit>=1.36
+altair>=5.2
+
+# --- Demo data source (no credentials) -------------------------------------
+duckdb>=0.10          # runs the generated SQL over the bundled CSV
+
+# --- Build the .hyper extract / package .twbx ------------------------------
+pantab>=3.0           # DataFrame -> .hyper (pulls in tableauhyperapi)
+
+# --- Production data source ------------------------------------------------
+snowflake-connector-python[pandas]>=3.6
+
+# --- Natural-language mode (pick ONE) --------------------------------------
+anthropic>=0.40
+# openai>=1.40
